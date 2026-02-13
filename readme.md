@@ -40,6 +40,12 @@ classification_assignment/
 - Python 3.8 or higher
 - See `requirements.txt` for all dependencies
 
+## clone repository
+```bash
+git clone https://github.com/satheeshbhukya/classification_assignment.git
+cd classification_assignment
+
+```
 ## Installation
 
 ### 1. Create a Virtual Environment
